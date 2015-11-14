@@ -4,6 +4,6 @@ Examples:
 
 [Part 2](https://github.com/yjkogan/example-budget-tracking-app/wiki/Part-2)
 
-[Part 3]
-[Part 4]
-[Part 5]
+[Part 3](https://github.com/yjkogan/example-budget-tracking-app/wiki/Part-3)
+
+[Part 4](https://github.com/yjkogan/example-budget-tracking-app/wiki/Part-4)
