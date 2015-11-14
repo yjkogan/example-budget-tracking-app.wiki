@@ -1,4 +1,4 @@
-Goal of this example: Learn about the component Life Cycle and working with AJAX requests.
+**Goal of this example:** Learn about the component Life Cycle and working with AJAX requests.
 
 **Reference**
 - [React component life cycle](https://facebook.github.io/react/docs/component-specs.html)
