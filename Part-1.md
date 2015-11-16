@@ -4,7 +4,7 @@ Let's start with the `SpendingItem.js` file. Right now, it just says "Put conten
 
 Go to the `App.js` file and add the props to the `<SpendingItem />` element. Next, return to `SpendingItem.js` and change the markup to show the information you want. Now look at localhost:3000. Does the item show what you passed in?
 
-Now we want to loop over all the example items in our state. To do this, we need to `Object.map` over the state's "spending" property. Within each step of the loop, we're going to return a `<Spending Item />`, with props set to the values of the item we're on within the loop.
+Now we want to loop over all the example items in our state. To do this, we need to [`Array.prototype.map'](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/map) over the state's "spending" property. Map loops over ever element in an array and lets you modify it before returning. In this case, we'll be turning it into a JSX element. This is a common pattern in React. We'll be looping over `this.state.spending` and within each step of the loop, we're going to return a `<Spending Item />`, with props set to the values of the item we're on within the loop.
 
 Now go back to localhost:3000 and open the developer console. You should see the following error:
 
